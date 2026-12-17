@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>المحفظة — صُنع لأجلك</title>
+  <meta name="description" content="تصميم م. محمد عبد العزيز">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="المحفظة">
+  <meta property="og:title" content="المحفظة — صُنع لأجلك">
+  <meta property="og:description" content="تصميم م. محمد عبد العزيز">
+  <meta property="og:url" content="https://hk1matata.github.io/w">
+  <meta property="og:image" content="https://hk1matata.github.io/Wallet-Updates/Wallet-Logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="المحفظة — صُنع لأجلك">
+  <meta name="twitter:description" content="تصميم م. محمد عبد العزيز">
+  <meta name="twitter:image" content="https://hk1matata.github.io/Wallet-Updates/Wallet-Logo.png">
+  <script>
+    var fb="https://github.com/hk1matata/Wallet-Updates/releases/latest";
+    fetch("https://api.github.com/repos/hk1matata/Wallet-Updates/releases/latest")
+      .then(function(r){return r.json()})
+      .then(function(d){
+        var a=(d.assets||[]).find(function(x){return /\.apk$/i.test(x.name||"")});
+        var u=(a&&a.browser_download_url)||fb;
+        var l=document.getElementById("dl");if(l)l.href=u;
+        location.replace(u);
+      })
+      .catch(function(){location.replace(fb)});
+  </script>
+</head>
+<body style="background:#0e1218;color:#eef2f7;font-family:system-ui,sans-serif;text-align:center;padding:40px 20px">
+  <p>المحفظة — صُنع لأجلك</p>
+  <a id="dl" href="https://github.com/hk1matata/Wallet-Updates/releases/latest" style="color:#398bd8">تحميل مباشر</a>
+</body>
+</html>
