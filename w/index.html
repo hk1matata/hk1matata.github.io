@@ -15,21 +15,11 @@
   <meta name="twitter:title" content="المحفظة — صُنع لأجلك">
   <meta name="twitter:description" content="تصميم م. محمد عبد العزيز">
   <meta name="twitter:image" content="https://hk1matata.github.io/Wallet-Updates/Wallet-Logo.png">
-  <script>
-    var fb="https://github.com/hk1matata/Wallet-Updates/releases/latest";
-    fetch("https://api.github.com/repos/hk1matata/Wallet-Updates/releases/latest")
-      .then(function(r){return r.json()})
-      .then(function(d){
-        var a=(d.assets||[]).find(function(x){return /\.apk$/i.test(x.name||"")});
-        var u=(a&&a.browser_download_url)||fb;
-        var l=document.getElementById("dl");if(l)l.href=u;
-        location.replace(u);
-      })
-      .catch(function(){location.replace(fb)});
-  </script>
+  <meta http-equiv="refresh" content="0;url=https://github.com/hk1matata/Wallet-Updates/releases/latest/download/wallet.apk">
+  <script>location.replace("https://github.com/hk1matata/Wallet-Updates/releases/latest/download/wallet.apk");</script>
 </head>
 <body style="background:#0e1218;color:#eef2f7;font-family:system-ui,sans-serif;text-align:center;padding:40px 20px">
   <p>المحفظة — صُنع لأجلك</p>
-  <a id="dl" href="https://github.com/hk1matata/Wallet-Updates/releases/latest" style="color:#398bd8">تحميل مباشر</a>
+  <a href="https://github.com/hk1matata/Wallet-Updates/releases/latest/download/wallet.apk" style="color:#398bd8">تحميل مباشر</a>
 </body>
 </html>
